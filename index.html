@@ -1,1 +1,57 @@
-test
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anka Kuşu Gift Shop | Anlamlı hediyeler, kişiye özel dokunuşlar</title>
+  <meta name="description" content="3D baskı dekoratif ürünler, isme özel kupalar, fotoğraflı hediyeler, mumlar ve oda kokuları. Türkiye’nin her yerine teslimat.">
+  <meta name="theme-color" content="#11321d">
+  <meta name="robots" content="noindex">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Anka Kuşu Gift Shop">
+  <meta property="og:description" content="Anlamlı hediyeler, kişiye özel dokunuşlar.">
+  <meta property="og:image" content="assets/img/hero-s.webp">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&family=Figtree:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" media="print" onload="this.media='all'" data-fonts>
+
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/layout.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/home.css">
+  <link rel="stylesheet" href="styles/shop.css">
+  <link rel="stylesheet" href="styles/product.css">
+  <link rel="stylesheet" href="styles/checkout.css">
+  <link rel="stylesheet" href="styles/account.css">
+  <link rel="stylesheet" href="styles/pages.css">
+</head>
+<body data-header="solid">
+  <a class="skip-link" href="#main" data-skip>İçeriğe geç</a>
+  <div id="header"></div>
+  <main id="main" tabindex="-1">
+    <noscript><p style="padding:4rem 1.5rem;text-align:center">Mağazayı görüntülemek için tarayıcınızda JavaScript’i açın.</p></noscript>
+  </main>
+  <footer class="footer on-dark" id="footer"></footer>
+  <div class="floating" id="floating"></div>
+  <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+
+  <script>
+    // Sunucudan açıldığında modüller, dosyaya çift tıklandığında (ya da bir modül yüklenemezse) tek parça paket kullanılır.
+    (function () {
+      function load(src, asModule, onError) {
+        var script = document.createElement('script');
+        if (asModule) script.type = 'module';
+        script.src = src;
+        script.onerror = onError || null;
+        document.body.appendChild(script);
+      }
+      var bundle = 'dist/app.bundle.js';
+      if (location.protocol === 'file:') load(bundle);
+      else load('src/main.js', true, function () { load(bundle); });
+    })();
+  </script>
+</body>
+</html>

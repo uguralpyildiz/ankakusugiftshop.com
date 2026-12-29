@@ -1,0 +1,141 @@
+/* Giriş ve üyelik, hesabım, favoriler, sipariş takibi */
+
+/* ---------------------------------------------------------------- giriş ve üyelik */
+.auth { display: grid; grid-template-columns: 1fr 1fr; min-height: calc(100svh - var(--bar-h) - var(--header-h)); }
+.auth__form { display: grid; align-content: center; gap: 1.25rem; width: 100%; max-width: calc(27rem + 2 * var(--gutter)); margin-inline: auto; padding: clamp(2rem, 5vw, 4.5rem) var(--gutter); }
+.auth__form h1 { font-size: clamp(2.25rem, 1.6rem + 2vw, 3.25rem); }
+.auth__lead { margin-top: -0.5rem; color: var(--ink-2); }
+.auth__lead strong { color: var(--ink); overflow-wrap: anywhere; }
+.auth__forgot { margin-top: -0.5rem; }
+.auth__media { position: relative; background: var(--tile); }
+.auth__media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 38% 70%; }
+.auth__demo { display: grid; gap: 0.65rem; margin-top: 0.75rem; padding-top: 1.75rem; border-top: 1px solid var(--line); }
+.auth__demo h2 { font-size: var(--title-sm); }
+.auth__demo p { font-size: var(--text-sm); color: var(--ink-2); }
+.auth__demo .btn { margin-top: 0.5rem; }
+
+/* ---------------------------------------------------------------- hesap kabuğu */
+.account { display: grid; grid-template-columns: 14rem minmax(0, 1fr); gap: clamp(2rem, 6vw, 6.5rem); align-items: start; padding-block: clamp(1.75rem, 3.5vw, 3rem) var(--section); }
+.account__side { position: sticky; top: calc(var(--header-compact) + 1.5rem); }
+.account__who { display: grid; padding-bottom: 1.25rem; border-bottom: 1px solid var(--line); line-height: 1.4; }
+.account__who strong { font: 500 1.25rem / 1.3 var(--serif); color: var(--emerald); }
+.account__who span { font-size: var(--text-sm); color: var(--ink-2); overflow-wrap: anywhere; }
+.account__nav { display: grid; gap: 0.1rem; margin-top: 0.9rem; }
+.account__nav :is(a, button) { display: block; width: 100%; padding: 0.5rem 0; color: var(--ink-2); }
+.account__nav :is(a, button):hover { color: var(--emerald); text-decoration: underline; text-underline-offset: 0.3em; text-decoration-color: var(--gold); }
+.account__nav [aria-current] { color: var(--emerald); font-weight: 600; text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 0.35em; }
+.account__nav li:last-child { margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px solid var(--line); }
+.account__main { min-width: 0; }
+.account__main h1 { font-size: clamp(2rem, 1.5rem + 1.5vw, 2.75rem); }
+.account__main h2 { font-size: var(--title-sm); }
+.account__main .grid { --columns: 3; margin-top: 1.75rem; }
+.account__main .rail__track { grid-auto-columns: calc((100% - 3 * var(--rail-gap)) / 4); }
+.account__main .chips { margin-top: 1.5rem; }
+.account__main .crumbs { padding-top: 0; }
+.account-title { display: flex; align-items: center; justify-content: space-between; gap: 1rem 2rem; flex-wrap: wrap; }
+.account-none { max-width: 38rem; padding-block: 2rem; }
+.account-form { max-width: 42rem; margin-top: 1.5rem; justify-items: start; }
+.account-form > * { width: 100%; }
+.account-form > .btn { width: auto; }
+.account-block { margin-top: 2.75rem; }
+.account-block__head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 0.9rem; }
+.account-block .stack { margin-top: 1rem; }
+.account-block > .btn { margin-top: 1.1rem; }
+.account-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem clamp(2rem, 5vw, 5rem); margin-top: 2.75rem; padding-top: 2.25rem; border-top: 1px solid var(--line); }
+.address-text { line-height: 1.6; color: var(--ink-2); }
+.address-text strong { color: var(--ink); }
+.coupon-rows { display: grid; gap: 0.75rem; }
+.coupon-rows li { display: grid; grid-template-columns: 11.5rem 1fr; align-items: start; gap: 0.35rem 1rem; }
+.coupon-rows .code { justify-self: start; font-size: var(--text-sm); }
+.coupon-rows .tiny { display: block; }
+
+/* ---------------------------------------------------------------- siparişler */
+.order-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; margin-bottom: 1.25rem; color: var(--ink-2); }
+.order-list { margin-top: 1.25rem; border-bottom: 1px solid var(--line); }
+.order-row { display: grid; grid-template-columns: 11.5rem 1fr 10rem 7.5rem auto; align-items: center; gap: 1.5rem; padding-block: 1.1rem; border-top: 1px solid var(--line); }
+.order-row__media { display: flex; gap: 0.4rem; }
+.order-row__media .line__img { width: 3.5rem; }
+.order-row__text strong { display: block; }
+.order-row .status { justify-self: start; }
+.order-row__total { text-align: right; font-variant-numeric: tabular-nums; }
+.order-row > .icon { color: var(--ink-3); transition: transform var(--fast); }
+.order-row:hover .order-row__text strong { text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 0.25em; }
+.order-row:hover > .icon { transform: translateX(3px); color: var(--emerald); }
+.order-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 1rem 2rem; margin-bottom: 0.75rem; }
+.order-head .order-meta { margin-top: 0.75rem; }
+.order-head__actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.order-track { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.85rem; margin-top: 1.25rem; font-size: var(--text-sm); }
+.order-track .icon:not(.icon--sm) { color: var(--gold-ink); }
+.order-track .code { margin-left: 0.35rem; }
+.order-foot { display: grid; grid-template-columns: 1.35fr 1fr; gap: 2rem clamp(2rem, 5vw, 5rem); margin-top: 1.5rem; padding-top: 2rem; border-top: 1px solid var(--line); }
+.order-end { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; margin-top: 2.5rem; padding: 1.25rem 1.5rem; background: var(--tile); border-radius: var(--radius); font-size: var(--text-sm); }
+.line__action { margin-top: 0.35rem; }
+
+.address-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 0 clamp(2rem, 5vw, 5rem); margin-top: 1rem; }
+.address-item { padding-block: 1.5rem; border-top: 1px solid var(--line); }
+.address-item h2 { display: flex; align-items: center; gap: 0.75rem; }
+.address-item h2 .status { font-family: var(--sans); letter-spacing: 0; }
+.address-item .address-text { margin-top: 0.6rem; }
+.address-item__actions { display: flex; flex-wrap: wrap; gap: 0.35rem 1.25rem; margin-top: 0.9rem; }
+
+.setting { display: flex; align-items: center; justify-content: space-between; gap: 1rem 2rem; padding-block: 1.25rem; border-bottom: 1px solid var(--line); }
+.setting h3 { font: 600 1rem / 1.4 var(--sans); letter-spacing: 0; color: var(--ink); }
+.setting p { max-width: 34rem; margin-top: 0.15rem; }
+.setting .btn { flex: none; }
+
+/* ---------------------------------------------------------------- favoriler ve takip */
+.favorites { padding-block: clamp(1.75rem, 3.5vw, 3rem) var(--section); }
+.favorites .grid { margin-top: 1.75rem; }
+.favorites .section-head { margin-top: 1rem; }
+.favorites-note { margin-top: 2.5rem; }
+.mini-list--alerts li { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.mini-list--alerts { max-width: 40rem; }
+
+.tracking { display: grid; grid-template-columns: 22rem minmax(0, 1fr); gap: clamp(2rem, 7vw, 7.5rem); align-items: start; padding-block: clamp(2rem, 4vw, 3.5rem) var(--section); }
+.tracking__form { display: grid; gap: 0.9rem; }
+.tracking__form .stack { margin-top: 0.75rem; }
+.tracking__result { display: grid; gap: 1.5rem; }
+.tracking__result h2 { font-size: var(--title-md); }
+.tracking__result h2:focus { outline: none; }
+.tracking__result .order-meta { margin: 0.5rem 0 0; }
+.tracking__result .facts { padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.overlay--form { --modal: 40rem; }
+
+/* ---------------------------------------------------------------- küçük ekranlar */
+@media (max-width: 68.75rem) {
+  .account { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; padding-top: 1.25rem; }
+  .account__side { position: static; min-width: 0; }
+  .account__who { display: none; }
+  .account__nav { display: flex; gap: 0.5rem; margin: 0 calc(-1 * var(--gutter)); padding-inline: var(--gutter); overflow-x: auto; scrollbar-width: none; }
+  .account__nav::-webkit-scrollbar { display: none; }
+  .account__nav :is(a, button) { padding: 0.45rem 1rem; border: 1px solid var(--line-strong); border-radius: 2rem; font-size: var(--text-sm); white-space: nowrap; }
+  .account__nav [aria-current] { background: var(--emerald); border-color: var(--emerald); color: var(--gold-soft); text-decoration: none; }
+  .account__nav li:last-child { margin: 0; padding: 0; border: 0; }
+  .account__main .rail__track { grid-auto-columns: calc((100% - 2 * var(--rail-gap)) / 3); }
+}
+@media (max-width: 53.75rem) {
+  .auth { grid-template-columns: 1fr; }
+  .auth__form { align-content: start; }
+  .auth__media { display: none; }
+  .tracking { grid-template-columns: minmax(0, 1fr); }
+  .order-row { grid-template-columns: auto 1fr auto; gap: 0.35rem 1rem; }
+  .order-row__media { grid-row: 1 / 3; }
+  .order-row__media .line__img + .line__img { display: none; }
+  .order-row__text { grid-column: 2 / 4; }
+  .order-row .status { grid-column: 2; }
+  .order-row__total { grid-column: 3; }
+  .order-row > .icon { display: none; }
+  .order-foot { grid-template-columns: 1fr; }
+}
+@media (max-width: 47.5rem) {
+  .account__main .grid { --columns: 2; }
+  .account__main .rail__track { grid-auto-columns: 46%; }
+  .account-pair { grid-template-columns: 1fr; }
+  .setting { flex-direction: column; align-items: flex-start; }
+  .order-head__actions { width: 100%; }
+}
+
+@media print {
+  .account { display: block; }
+  .account__side, .order-head__actions, .order-end, .line__action, .crumbs { display: none; }
+}

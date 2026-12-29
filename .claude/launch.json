@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "magaza",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["tools/serve.py", "8420"],
+      "port": 8420
+    }
+  ]
+}

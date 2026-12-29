@@ -1,0 +1,72 @@
+/** Blog yazıları. `image` ürün klasöründeki bir görseldir; `products` yazının altında gösterilir. */
+export const POSTS = [
+  {
+    slug: 'isim-mi-tarih-mi-fotograf-mi',
+    title: 'İsim mi, tarih mi, fotoğraf mı?',
+    date: '2026-12-18', minutes: 4, image: 'urun/isme-ozel-zumrut-kupa/2',
+    summary: 'Kişiye özel hediyede ne yazacağınıza karar vermek, ürünü seçmekten zor olabiliyor. Üç basit soru işi kolaylaştırıyor.',
+    products: ['isme-ozel-zumrut-kupa', 'altin-cerceve', 'pleksi-plaket', 'plaka-anahtarlik'],
+    blocks: [
+      { p: 'Kişiye özel bir hediyenin değeri üzerindeki yazıdan gelir. Aynı kupa, doğru cümleyle yıllarca saklanır; yanlış cümleyle dolabın arkasına gider. Karar verirken şu üç soruyu sorun.' },
+      { h: 'Her gün mü kullanacak, saklayacak mı?' },
+      { p: 'Her gün elinde olacak bir şeyde kısa yazı daha iyidir. Kupada isim yeterli. Saklanacak bir şeyde ise tarih ve yer anlam kazanır: çerçevenin altına yazılan “Bozcaada, 2019” on yıl sonra bile bir şey anlatır.' },
+      { h: 'Başkaları görünce rahat eder mi?' },
+      { p: 'Ofiste kullanacağı kupaya özel bir cümle yazarsanız ofise götüremez. Aranızdaki şakayı kupaya değil, not kartına yazın.' },
+      { h: 'Fotoğraf tek başına yetiyor mu?' },
+      { p: 'İyi bir fotoğraf genellikle açıklama istemez. Yüzleri net, arkası sade bir kare seçin. Yazı eklemek istiyorsanız iki ya da üç kelimeyi geçmeyin.' },
+      { p: 'Hâlâ kararsızsanız ismi seçin. İnsan kendi adını görmekten sıkılmıyor.' },
+    ],
+  },
+  {
+    slug: 'kokulu-mum-nasil-yakilir',
+    title: 'Kokulu mumu ortasından çökmeden yakmak',
+    date: '2026-12-04', minutes: 3, image: 'urun/orman-amberi-mum/2',
+    summary: 'Mumun ortası çukurlaşıyor, kenarları olduğu gibi kalıyorsa sorun mumda değil, ilk yakışta.',
+    products: ['orman-amberi-mum', 'damla-tealight-mumluk', 'sarmal-oda-kokusu'],
+    blocks: [
+      { p: 'Mum ilk yakıldığı günü hatırlar. İlk seferde yalnızca ortası erirse sonraki yakışlarda da hep o çukurdan devam eder ve mumun yarısı boşa gider.' },
+      { h: 'İlk yakış' },
+      { p: 'Yüzeyin tamamı eriyip bardağın kenarına ulaşana kadar bekleyin. 8 santimlik bir bardakta bu yaklaşık iki saat sürer. Vaktiniz yoksa o gün yakmayın.' },
+      { h: 'Fitili kısaltın' },
+      { p: 'Her yakıştan önce fitili 5 milimetreye kısaltın. Uzun fitil is yapar, alevi büyütür ve mumu gereğinden hızlı bitirir.' },
+      { h: 'Dört saatten uzun yakmayın' },
+      { p: 'Bardak ısındıkça koku güçlenmez, tersine bozulur. Söndürüp soğumasını bekleyin.' },
+      { h: 'Bitince bardağı atmayın' },
+      { p: 'Dipte yarım santim kaldığında yakmayı bırakın. Bardağa ılık su koyun, kalan mum yüzeye çıkar. Yıkayıp kalemlik ya da küçük bir vazo olarak kullanabilirsiniz.' },
+    ],
+  },
+  {
+    slug: 'pla-nedir',
+    title: '3D baskı ürünler neden katmanlı görünür?',
+    date: '2026-11-20', minutes: 4, image: 'urun/nervurlu-damla-vazo/3',
+    summary: 'Vazolarımızın üzerindeki ince çizgiler kusur değil. Nasıl oluştuklarını ve ürünlerin nasıl korunacağını anlattık.',
+    products: ['nervurlu-damla-vazo', 'prizma-low-poly-vazo', 'low-poly-kartal-biblo', 'dalga-yivli-vazo'],
+    blocks: [
+      { p: '3D yazıcı, erimiş plastiği ince bir iplik gibi serer ve üst üste koyarak yükselir. Her katman yaklaşık çeyrek milimetredir. 22 santimlik bir vazo bu yüzden 900’e yakın katmandan oluşur.' },
+      { h: 'Malzeme: PLA' },
+      { p: 'PLA, mısır ve şeker kamışı gibi bitkilerin nişastasından üretilen bir plastiktir. Serttir, boyanmadan renklidir ve basılırken ağır koku çıkarmaz.' },
+      { h: 'Sevmediği tek şey: ısı' },
+      { p: '55 derecenin üzerinde yumuşamaya başlar. Bulaşık makinesi, radyatörün üstü ve yazın güneşte kalan araba uygun yerler değildir. Oda sıcaklığında yıllarca biçimini korur.' },
+      { h: 'Temizlik' },
+      { p: 'Kuru ve yumuşak bir fırça yeterli. Leke olursa ılık suyla nemlendirilmiş bez kullanın, ovalamayın.' },
+    ],
+  },
+  {
+    slug: 'ogretmene-hediye',
+    title: 'Öğretmene hediye seçerken işe yarayan küçük kurallar',
+    date: '2026-11-06', minutes: 3, image: 'urun/kapusonlu-kalemlik/2',
+    summary: 'Sınıfça alınacak hediyede hem öğretmeni hem de velileri rahat ettiren birkaç öneri.',
+    products: ['ogretmenler-gunu-kupasi', 'kapusonlu-kalemlik', 'pleksi-plaket', 'sarmal-oda-kokusu'],
+    blocks: [
+      { p: 'Öğretmenlerin dolabında genellikle çok sayıda kupa olur. Kupa almayın demiyoruz; ama üzerinde adı ve branşı yazan kupa, o yığının içinden çıkıp masaya gelir.' },
+      { h: 'Masada işe yarayan şeyler' },
+      { p: 'Kalemlik, not tahtası, küçük bir saksı. Sınıfta her gün kullanılan bir hediye, pahalı bir hediyeden daha çok hatırlanır.' },
+      { h: 'Birlikte alıyorsanız' },
+      { p: 'Tek ve kalıcı bir şey seçin. Plaketin alt satırına sınıfın adını ve yılı yazdırın: “4-B, 2026”. Çocukların imzaladığı bir kart da ekleyin.' },
+      { h: 'Zamanlama' },
+      { p: 'Kasım ayının ikinci yarısı en yoğun dönemimiz. Kişiye özel ürünlerde 24 Kasım’dan en az on gün önce sipariş verin.' },
+    ],
+  },
+];
+
+export const getPost = (slug) => POSTS.find((post) => post.slug === slug);
